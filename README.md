@@ -21,7 +21,7 @@ Everything else: [github.com/damiansire?tab=repositories](https://github.com/dam
 
 ## 🔒 Private work
 
-Rust, 3D animation, video editing and game creation. These are not public, so there is nothing to link: they are here as context, not as evidence.
+Rust, 3D animation, video editing and game creation.
 
 ## 🎥 YouTube
 
