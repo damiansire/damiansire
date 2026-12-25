@@ -2,7 +2,7 @@
 
 **Angular GDE** (Google Developer Expert), Software Engineer and YouTube content creator · [damiansire.com](https://damiansire.com/)
 
-I build in public: small libraries, developer tooling and web experiences, mostly around Angular, TypeScript and Rust.
+I build in public: developer tooling and web experiences, mostly around Angular, TypeScript and Rust.
 
 ## 🚀 Featured projects
 
