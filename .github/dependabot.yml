@@ -6,3 +6,20 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+
+  # The local lint. markdownlint-cli2 pins the exact version of its dependencies,
+  # so their security fixes only arrive with a new version of it. Before merging
+  # one, check that markdownlint-cli2-action (link-check.yml) bundles the same
+  # version: `pnpm lint` has to be the check CI runs.
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      security:
+        applies-to: "security-updates"
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
